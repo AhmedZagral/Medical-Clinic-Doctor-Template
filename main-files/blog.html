@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stay informed with the latest commercial construction industry insights, trends, and project updates from BuildCore.">
+    <title>Blog | BuildCore Construction & Architecture</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="fas fa-building"></i>
+                        <span>BuildCore</span>
+                    </a>
+                </div>
+                
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-cta">
+                    <a href="contact.html#contact-form" class="btn btn-primary">Get a Quote</a>
+                </div>
+                
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero-background">
+            <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1920&q=80" alt="BuildCore Blog" loading="lazy">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">Industry Insights & News</h1>
+                <p class="page-subtitle">Expert perspectives on commercial construction and architecture</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Filter Section -->
+    <section class="blog-filter-section section-padding">
+        <div class="container">
+            <div class="filter-controls reveal">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="blogSearch" placeholder="Search articles by keyword...">
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">All Articles</button>
+                    <button class="filter-btn" data-category="trends">Industry Trends</button>
+                    <button class="filter-btn" data-category="projects">Project Updates</button>
+                    <button class="filter-btn" data-category="safety">Safety</button>
+                    <button class="filter-btn" data-category="technology">Technology</button>
+                    <button class="filter-btn" data-category="sustainability">Sustainability</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="blog-grid-section section-padding-bottom">
+        <div class="container">
+            <div class="blog-grid" id="blogGrid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card reveal" data-category="trends" data-keywords="commercial construction trends 2025 technology innovation">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&q=80" alt="2025 Construction Trends" loading="lazy">
+                        <span class="blog-badge">Industry Trends</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> Nov 20, 2025</span>
+                            <span class="blog-reading-time"><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="blog-single.html">Top 10 Commercial Construction Trends for 2025</a>
+                        </h3>
+                        <p class="blog-excerpt">Discover the emerging technologies and innovative practices shaping the future of commercial construction projects nationwide.</p>
+                        <a href="blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card reveal" data-category="projects" data-keywords="hospital construction medical center project completion healthcare">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=600&q=80" alt="Hospital Project Completion" loading="lazy">
+                        <span class="blog-badge">Project Updates</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> Nov 15, 2025</span>
+                            <span class="blog-reading-time"><i class="far fa-clock"></i> 4 min read</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="blog-single.html">Regional Medical Center Project Completed Ahead of Schedule</a>
+                        </h3>
+                        <p class="blog-excerpt">Our team successfully delivered a state-of-the-art 200,000 sq ft medical facility three weeks ahead of schedule.</p>
+                        <a href="blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card reveal" data-category="safety" data-keywords="construction safety protocols osha compliance workplace safety site management">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80" alt="Safety Protocols" loading="lazy">
+                        <span class="blog-badge">Safety</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> Nov 10, 2025</span>
+                            <span class="blog-reading-time"><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="blog-single.html">Advanced Safety Protocols: Achieving Zero Incidents</a>
+                        </h3>
+                        <p class="blog-excerpt">Learn how our comprehensive safety program has maintained an exceptional incident-free record across all active sites.</p>
+                        <a href="blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card reveal" data-category="technology" data-keywords="bim building information modeling technology construction software digital tools">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80" alt="BIM Technology" loading="lazy">
+                        <span class="blog-badge">Technology</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> Nov 5, 2025</span>
+                            <span class="blog-reading-time"><i class="far fa-clock"></i> 7 min read</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="blog-single.html">How BIM Technology Is Transforming Project Delivery</a>
+                        </h3>
+                        <p class="blog-excerpt">Building Information Modeling revolutionizes collaboration, reduces errors, and streamlines construction workflows.</p>
+                        <a href="blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card reveal" data-category="sustainability" data-keywords="green building leed certification sustainable construction energy efficiency environmental">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=80" alt="Sustainable Building" loading="lazy">
+                        <span class="blog-badge">Sustainability</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> Oct 30, 2025</span>
+                            <span class="blog-reading-time"><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="blog-single.html">Achieving LEED Platinum: Our Sustainable Building Journey</a>
+                        </h3>
+                        <p class="blog-excerpt">Explore the strategies and innovations that earned our latest project the highest green building certification.</p>
+                        <a href="blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card reveal" data-category="trends" data-keywords="modular construction prefab building efficiency cost savings modern methods">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Modular Construction" loading="lazy">
+                        <span class="blog-badge">Industry Trends</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> Oct 25, 2025</span>
+                            <span class="blog-reading-time"><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="blog-single.html">The Rise of Modular Construction in Commercial Projects</a>
+                        </h3>
+                        <p class="blog-excerpt">Prefabricated building components offer significant advantages in speed, cost, and quality control for modern construction.</p>
+                        <a href="blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 7 -->
+                <article class="blog-card reveal" data-category="projects" data-keywords="office building corporate headquarters project showcase commercial space">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Corporate Headquarters" loading="lazy">
+                        <span class="blog-badge">Project Updates</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> Oct 20, 2025</span>
+                            <span class="blog-reading-time"><i class="far fa-clock"></i> 4 min read</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="blog-single.html">TechCorp Headquarters: A Modern Workplace Masterpiece</a>
+                        </h3>
+                        <p class="blog-excerpt">Behind the scenes of our award-winning corporate campus featuring cutting-edge amenities and sustainable design.</p>
+                        <a href="blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 8 -->
+                <article class="blog-card reveal" data-category="technology" data-keywords="construction automation robotics artificial intelligence ai innovation equipment">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=600&q=80" alt="Construction Automation" loading="lazy">
+                        <span class="blog-badge">Technology</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> Oct 15, 2025</span>
+                            <span class="blog-reading-time"><i class="far fa-clock"></i> 8 min read</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="blog-single.html">Robotics and AI in Construction: The Future Is Now</a>
+                        </h3>
+                        <p class="blog-excerpt">Automation technologies are enhancing precision, safety, and productivity across construction sites worldwide.</p>
+                        <a href="blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 9 -->
+                <article class="blog-card reveal" data-category="safety" data-keywords="worker training construction education certification skills development safety programs">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80" alt="Worker Training" loading="lazy">
+                        <span class="blog-badge">Safety</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> Oct 10, 2025</span>
+                            <span class="blog-reading-time"><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="blog-single.html">Investing in People: Our Comprehensive Training Programs</a>
+                        </h3>
+                        <p class="blog-excerpt">Continuous education and certification programs ensure our workforce remains the industry's most qualified and safest.</p>
+                        <a href="blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- No Results Message -->
+            <div id="noResults" class="no-results" style="display: none;">
+                <i class="fas fa-search"></i>
+                <h3>No articles found</h3>
+                <p>Try adjusting your search or filter criteria</p>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination reveal">
+                <a href="#" class="pagination-btn disabled"><i class="fas fa-chevron-left"></i> Previous</a>
+                <div class="pagination-numbers">
+                    <a href="#" class="pagination-number active">1</a>
+                    <a href="#" class="pagination-number">2</a>
+                    <a href="#" class="pagination-number">3</a>
+                </div>
+                <a href="#" class="pagination-btn">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-building"></i>
+                        <span>BuildCore</span>
+                    </div>
+                    <p class="footer-description">Leading commercial construction and architecture firm delivering exceptional projects for over 25 years.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Design & Architecture</a></li>
+                        <li><a href="services.html">General Contracting</a></li>
+                        <li><a href="services.html">Renovation</a></li>
+                        <li><a href="services.html">Pre-Construction</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Construction Ave, Building District, ST 12345</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@buildcore.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2025 BuildCore Construction & Architecture. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <span class="separator">|</span>
+                    <a href="terms.html">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

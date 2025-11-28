@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare Clinic Template - Documentation</title>
+    <link rel="stylesheet" href="assets/css/docs.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Documentation</h2>
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#getting-started" class="active">Getting Started</a></li>
+                <li><a href="#file-structure">File Structure</a></li>
+                <li><a href="#installation">Installation</a></li>
+                <li><a href="#customization">Customization</a></li>
+                <li><a href="#colors">Colors & Branding</a></li>
+                <li><a href="#images">Images</a></li>
+                <li><a href="#forms">Form Setup</a></li>
+                <li><a href="#responsive">Responsive Design</a></li>
+                <li><a href="#animations">Animations</a></li>
+                <li><a href="#browser-support">Browser Support</a></li>
+                <li><a href="#troubleshooting">Troubleshooting</a></li>
+                <li><a href="#credits">Credits</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="docs-hero">
+                <h1>MediCare Clinic Template</h1>
+                <p class="lead">Professional Healthcare Website Template - Complete Documentation</p>
+                <div class="version-badge">Version 1.0.0</div>
+            </section>
+
+            <!-- Getting Started -->
+            <section id="getting-started" class="docs-section">
+                <h2>Getting Started</h2>
+                <p>Thank you for choosing the MediCare Clinic Template! This documentation will guide you through setup, customization, and deployment of your healthcare website.</p>
+                
+                <div class="info-box">
+                    <h3>What's Included</h3>
+                    <ul>
+                        <li>4 fully responsive HTML pages (Home, About, Services, Contact)</li>
+                        <li>Clean, semantic HTML5 markup</li>
+                        <li>Modern CSS3 styling with custom properties</li>
+                        <li>Vanilla JavaScript for interactions</li>
+                        <li>Scroll animations and smooth transitions</li>
+                        <li>Fixed floating appointment button</li>
+                        <li>Mobile-responsive navigation</li>
+                        <li>SEO-friendly structure</li>
+                    </ul>
+                </div>
+
+                <h3>Quick Start</h3>
+                <ol>
+                    <li>Extract the template files to your local directory</li>
+                    <li>Open <code>main-files/index.html</code> in your browser</li>
+                    <li>Customize colors, content, and images</li>
+                    <li>Set up form submission (see Form Setup section)</li>
+                    <li>Deploy to your hosting provider</li>
+                </ol>
+            </section>
+
+            <!-- File Structure -->
+            <section id="file-structure" class="docs-section">
+                <h2>File Structure</h2>
+                <p>The template follows a clean, organized structure for easy navigation and maintenance:</p>
+                
+                <div class="code-block">
+                    <pre><code>medicare-clinic-template/
+│
+├── main-files/
+│   ├── index.html          # Homepage
+│   ├── about.html          # About Us page
+│   ├── services.html       # Services page
+│   └── contact.html        # Contact & Appointment page
+│
+├── assets/
+│   ├── css/
+│   │   ├── style.css       # Main stylesheet
+│   │   └── responsive.css  # Media queries
+│   │
+│   └── js/
+│       └── main.js         # JavaScript functionality
+│
+└── documentation/
+    ├── index.html          # This documentation
+    └── assets/
+        ├── css/
+        │   └── docs.css
+        └── js/
+            └── docs.js</code></pre>
+                </div>
+
+                <div class="warning-box">
+                    <strong>Important:</strong> Maintain this file structure for proper functionality. All paths are relative and moving files may break links.
+                </div>
+            </section>
+
+            <!-- Installation -->
+            <section id="installation" class="docs-section">
+                <h2>Installation</h2>
+                
+                <h3>Local Development</h3>
+                <ol>
+                    <li><strong>Extract Files:</strong> Unzip the template package to your desired location</li>
+                    <li><strong>Open in Browser:</strong> Navigate to <code>main-files/index.html</code> and open with your preferred browser</li>
+                    <li><strong>Edit Content:</strong> Use any text editor or IDE (VS Code, Sublime Text, Atom recommended)</li>
+                </ol>
+
+                <h3>Deployment Options</h3>
+                
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Option 1: Traditional Web Hosting (cPanel, FTP)</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>Connect to your hosting via FTP (FileZilla, Cyberduck)</li>
+                                <li>Upload all files from <code>main-files/</code> and <code>assets/</code> to your public_html or www directory</li>
+                                <li>Ensure file structure is maintained</li>
+                                <li>Access your domain to view the site</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Option 2: Netlify (Recommended for Beginners)</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>Create account at <a href="https://www.netlify.com/" target="_blank">netlify.com</a></li>
+                                <li>Drag and drop your template folder into Netlify</li>
+                                <li>Netlify automatically deploys and provides a URL</li>
+                                <li>Connect custom domain in settings</li>
+                                <li>Enable Netlify Forms for contact form (see Form Setup)</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Option 3: GitHub Pages</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>Create a GitHub repository</li>
+                                <li>Push your template files to the repository</li>
+                                <li>Enable GitHub Pages in repository settings</li>
+                                <li>Select the branch and folder containing your files</li>
+                                <li>Access via yourname.github.io/repository-name</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Option 4: Vercel</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>Sign up at <a href="https://vercel.com/" target="_blank">vercel.com</a></li>
+                                <li>Import your project from GitHub or upload directly</li>
+                                <li>Vercel automatically builds and deploys</li>
+                                <li>Configure custom domain in project settings</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Customization -->
+            <section id="customization" class="docs-section">
+                <h2>Customization</h2>
+                
+                <h3>Basic Content Changes</h3>
+                <p>To customize the template content:</p>
+                
+                <div class="step-box">
+                    <h4>1. Clinic Information</h4>
+                    <p>Update your clinic name, address, and contact details in all HTML files:</p>
+                    <div class="code-block">
+                        <pre><code>&lt;!-- In header --&gt;
+&lt;span&gt;MediCare&lt;span class="logo-accent"&gt;Clinic&lt;/span&gt;&lt;/span&gt;
+
+&lt;!-- In footer --&gt;
+&lt;span&gt;123 Healthcare Avenue&lt;br&gt;Medical District, City 110001&lt;/span&gt;
+&lt;span&gt;+91 123-456-7890&lt;/span&gt;
+&lt;span&gt;info@medicareclinic.com&lt;/span&gt;</code></pre>
+                    </div>
+                </div>
+
+                <div class="step-box">
+                    <h4>2. Page Titles and Meta Tags</h4>
+                    <p>Update SEO information in the <code>&lt;head&gt;</code> section of each page:</p>
+                    <div class="code-block">
+                        <pre><code>&lt;title&gt;Your Clinic Name - Trusted Healthcare Services&lt;/title&gt;
+&lt;meta name="description" content="Your custom description here"&gt;</code></pre>
+                    </div>
+                </div>
+
+                <div class="step-box">
+                    <h4>3. Services</h4>
+                    <p>Modify service offerings in <code>index.html</code> and <code>services.html</code>:</p>
+                    <ul>
+                        <li>Edit service titles and descriptions</li>
+                        <li>Add or remove service cards as needed</li>
+                        <li>Update service icons (SVG code provided)</li>
+                    </ul>
+                </div>
+
+                <div class="step-box">
+                    <h4>4. Team Members</h4>
+                    <p>Add your actual medical team in the "Our Team" section:</p>
+                    <ul>
+                        <li>Replace placeholder names and credentials</li>
+                        <li>Update professional images</li>
+                        <li>Modify specialties and experience</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Colors & Branding -->
+            <section id="colors" class="docs-section">
+                <h2>Colors & Branding</h2>
+                <p>The template uses CSS custom properties (variables) for easy color customization.</p>
+                
+                <h3>Color Palette</h3>
+                <p>Open <code>assets/css/style.css</code> and find the <code>:root</code> section (lines 13-23):</p>
+                
+                <div class="code-block">
+                    <pre><code>:root {
+    --primary-color: #0FA4AF;      /* Main brand color (teal) */
+    --primary-dark: #0D8A94;       /* Darker shade for hovers */
+    --secondary-color: #4ECDC4;    /* Secondary accent */
+    --accent-color: #6BCF7F;       /* Success/accent color (green) */
+    --text-dark: #2C3E50;          /* Main text color */
+    --text-light: #5A6C7D;         /* Secondary text */
+    --bg-light: #F8FAFB;           /* Light background */
+    --bg-white: #FFFFFF;           /* White background */
+    --border-color: #E1E8ED;       /* Border color */
+}</code></pre>
+                </div>
+
+                <div class="color-showcase">
+                    <div class="color-item">
+                        <div class="color-swatch" style="background: #0FA4AF;"></div>
+                        <div class="color-info">
+                            <strong>Primary Color</strong>
+                            <code>#0FA4AF</code>
+                            <p>Used for buttons, links, highlights</p>
+                        </div>
+                    </div>
+                    <div class="color-item">
+                        <div class="color-swatch" style="background: #4ECDC4;"></div>
+                        <div class="color-info">
+                            <strong>Secondary Color</strong>
+                            <code>#4ECDC4</code>
+                            <p>Used for gradients, accents</p>
+                        </div>
+                    </div>
+                    <div class="color-item">
+                        <div class="color-swatch" style="background: #6BCF7F;"></div>
+                        <div class="color-info">
+                            <strong>Accent Color</strong>
+                            <code>#6BCF7F</code>
+                            <p>Used for checkmarks, success states</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Changing Colors</h3>
+                <p>Simply replace the hex color values in the <code>:root</code> section. Changes will automatically apply throughout the entire template.</p>
+
+                <div class="info-box">
+                    <h4>Color Accessibility Tips</h4>
+                    <ul>
+                        <li>Ensure sufficient contrast between text and backgrounds (WCAG 2.1 guidelines)</li>
+                        <li>Test your colors with online contrast checkers</li>
+                        <li>Use calming, trust-building colors for healthcare (blues, greens, soft tones)</li>
+                        <li>Avoid overly bright or aggressive colors</li>
+                    </ul>
+                </div>
+
+                <h3>Logo Customization</h3>
+                <p>The template includes an SVG logo placeholder. To use your own logo:</p>
+                
+                <div class="code-block">
+                    <pre><code>&lt;!-- Replace the SVG icon with your logo image --&gt;
+&lt;div class="logo"&gt;
+    &lt;a href="index.html"&gt;
+        &lt;img src="../assets/images/logo.png" alt="Your Clinic Logo" width="40"&gt;
+        &lt;span&gt;YourClinic&lt;span class="logo-accent"&gt;Name&lt;/span&gt;&lt;/span&gt;
+    &lt;/a&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+            </section>
+
+            <!-- Images -->
+            <section id="images" class="docs-section">
+                <h2>Images</h2>
+                
+                <h3>Image Placeholders</h3>
+                <p>The template currently uses Unsplash placeholder images for demonstration. Replace these with your own professional medical imagery.</p>
+                
+                <h3>Recommended Image Sizes</h3>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Location</th>
+                                <th>Recommended Size</th>
+                                <th>Format</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Hero Image</td>
+                                <td>800 x 600 pixels</td>
+                                <td>JPG, WebP</td>
+                            </tr>
+                            <tr>
+                                <td>Team Photos</td>
+                                <td>400 x 450 pixels</td>
+                                <td>JPG, WebP</td>
+                            </tr>
+                            <tr>
+                                <td>Service Detail Images</td>
+                                <td>600 x 500 pixels</td>
+                                <td>JPG, WebP</td>
+                            </tr>
+                            <tr>
+                                <td>Testimonial Avatars</td>
+                                <td>80 x 80 pixels</td>
+                                <td>JPG</td>
+                            </tr>
+                            <tr>
+                                <td>Logo</td>
+                                <td>120 x 40 pixels (or proportional)</td>
+                                <td>PNG, SVG</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>How to Replace Images</h3>
+                <ol>
+                    <li>Create an <code>assets/images/</code> folder in your template directory</li>
+                    <li>Save your images with descriptive names (e.g., <code>hero-clinic.jpg</code>, <code>doctor-smith.jpg</code>)</li>
+                    <li>Update the image URLs in your HTML files:</li>
+                </ol>
+
+                <div class="code-block">
+                    <pre><code>&lt;!-- Before --&gt;
+&lt;img src="https://images.unsplash.com/photo-123456" alt="..."&gt;
+
+&lt;!-- After --&gt;
+&lt;img src="../assets/images/hero-clinic.jpg" alt="Modern clinic interior"&gt;</code></pre>
+                </div>
+
+                <div class="info-box">
+                    <h4>Image Optimization Tips</h4>
+                    <ul>
+                        <li>Compress images before uploading (use TinyPNG, ImageOptim, or similar)</li>
+                        <li>Consider using WebP format for better compression</li>
+                        <li>Always include descriptive alt text for accessibility</li>
+                        <li>Use professional, high-quality medical photography</li>
+                        <li>Ensure images convey trust, cleanliness, and professionalism</li>
+                    </ul>
+                </div>
+
+                <h3>Image Sources</h3>
+                <p>If you need stock medical images, consider these resources:</p>
+                <ul>
+                    <li><a href="https://unsplash.com/s/photos/medical" target="_blank">Unsplash</a> - Free high-quality photos</li>
+                    <li><a href="https://www.pexels.com/search/medical/" target="_blank">Pexels</a> - Free stock photos</li>
+                    <li><a href="https://pixabay.com/images/search/healthcare/" target="_blank">Pixabay</a> - Free images and vectors</li>
+                    <li><a href="https://www.shutterstock.com/" target="_blank">Shutterstock</a> - Premium stock photos (paid)</li>
+                </ul>
+            </section>
+
+            <!-- Forms Setup -->
+            <section id="forms" class="docs-section">
+                <h2>Form Setup</h2>
+                <p>The appointment form requires server-side processing or a third-party service to send emails. Pure HTML/CSS/JS cannot send emails directly.</p>
+
+                <div class="warning-box">
+                    <strong>Important:</strong> The form currently shows an alert on submission. You must implement one of the following solutions for actual email delivery.
+                </div>
+
+                <h3>Linking Forms to Your Email</h3>
+
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Method 1: Formspree (Easiest - Recommended)</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Best for:</strong> Beginners, no coding required</p>
+                            <p><strong>Cost:</strong> Free tier available (50 submissions/month), paid plans from $10/month</p>
+                            
+                            <h4>Setup Steps:</h4>
+                            <ol>
+                                <li>Go to <a href="https://formspree.io/" target="_blank">formspree.io</a> and create a free account</li>
+                                <li>Click "New Form" and enter your email address</li>
+                                <li>Copy your unique form endpoint (e.g., <code>https://formspree.io/f/abc123</code>)</li>
+                                <li>Open <code>main-files/contact.html</code></li>
+                                <li>Find the form tag and update it:</li>
+                            </ol>
+
+                            <div class="code-block">
+                                <pre><code>&lt;!-- Replace this --&gt;
+&lt;form class="appointment-form" id="appointmentForm"&gt;
+
+&lt;!-- With this --&gt;
+&lt;form class="appointment-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST"&gt;</code></pre>
+                            </div>
+
+                            <ol start="6">
+                                <li>Remove or comment out the JavaScript form handler in <code>main.js</code></li>
+                                <li>Test your form - submissions will be emailed to you</li>
+                            </ol>
+
+                            <div class="success-box">
+                                <strong>Pros:</strong> Easy setup, no coding, spam protection included, form management dashboard
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Method 2: Netlify Forms</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Best for:</strong> Sites hosted on Netlify</p>
+                            <p><strong>Cost:</strong> Free tier (100 submissions/month), paid plans from $19/month</p>
+                            
+                            <h4>Setup Steps:</h4>
+                            <ol>
+                                <li>Deploy your site to Netlify (see Installation section)</li>
+                                <li>Open <code>main-files/contact.html</code></li>
+                                <li>Add the <code>netlify</code> attribute to your form:</li>
+                            </ol>
+
+                            <div class="code-block">
+                                <pre><code>&lt;form class="appointment-form" name="appointment" netlify&gt;
+    &lt;!-- Add hidden input for form name --&gt;
+    &lt;input type="hidden" name="form-name" value="appointment"&gt;
+    
+    &lt;!-- Your existing form fields --&gt;
+&lt;/form&gt;</code></pre>
+                            </div>
+
+                            <ol start="4">
+                                <li>Deploy/redeploy your site</li>
+                                <li>Configure email notifications in Netlify dashboard: Site Settings → Forms → Notifications</li>
+                                <li>Add your email to receive notifications</li>
+                            </ol>
+
+                            <div class="success-box">
+                                <strong>Pros:</strong> Built-in with Netlify, spam filtering, no external service needed
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Method 3: PHP Mail Script</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Best for:</strong> Traditional hosting with PHP support</p>
+                            <p><strong>Cost:</strong> Free (included with most hosting)</p>
+                            
+                            <h4>Setup Steps:</h4>
+                            <ol>
+                                <li>Create a new file named <code>process-form.php</code> in your root directory</li>
+                                <li>Add this code:</li>
+                            </ol>
+
+                            <div class="code-block">
+                                <pre><code>&lt;?php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    // Sanitize input
+    $firstName = htmlspecialchars($_POST['firstName']);
+    $lastName = htmlspecialchars($_POST['lastName']);
+    $email = filter_var($_POST['email'], FILTER_SANITIZE_EMAIL);
+    $phone = htmlspecialchars($_POST['phone']);
+    $department = htmlspecialchars($_POST['department']);
+    $date = htmlspecialchars($_POST['preferredDate']);
+    $time = htmlspecialchars($_POST['preferredTime']);
+    $message = htmlspecialchars($_POST['message']);
+    
+    // Your email
+    $to = "your-email@example.com";
+    
+    // Email subject
+    $subject = "New Appointment Request from $firstName $lastName";
+    
+    // Email body
+    $body = "New Appointment Request\n\n";
+    $body .= "Name: $firstName $lastName\n";
+    $body .= "Email: $email\n";
+    $body .= "Phone: $phone\n";
+    $body .= "Department: $department\n";
+    $body .= "Preferred Date: $date\n";
+    $body .= "Preferred Time: $time\n";
+    $body .= "Message: $message\n";
+    
+    // Email headers
+    $headers = "From: $email\r\n";
+    $headers .= "Reply-To: $email\r\n";
+    
+    // Send email
+    if (mail($to, $subject, $body, $headers)) {
+        header("Location: contact.html?success=1");
+        exit();
+    } else {
+        header("Location: contact.html?error=1");
+        exit();
+    }
+}
+?&gt;</code></pre>
+                            </div>
+
+                            <ol start="3">
+                                <li>Update your form in <code>contact.html</code>:</li>
+                            </ol>
+
+                            <div class="code-block">
+                                <pre><code>&lt;form class="appointment-form" action="process-form.php" method="POST"&gt;</code></pre>
+                            </div>
+
+                            <ol start="4">
+                                <li>Update <code>your-email@example.com</code> with your actual email</li>
+                                <li>Upload both files to your server</li>
+                                <li>Test the form</li>
+                            </ol>
+
+                            <div class="warning-box">
+                                <strong>Note:</strong> Some hosting providers require additional SMTP configuration. Contact your host if emails don't send.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Method 4: EmailJS (Client-Side)</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Best for:</strong> Static hosting without backend</p>
+                            <p><strong>Cost:</strong> Free tier (200 emails/month), paid plans from $7/month</p>
+                            
+                            <h4>Setup Steps:</h4>
+                            <ol>
+                                <li>Sign up at <a href="https://www.emailjs.com/" target="_blank">emailjs.com</a></li>
+                                <li>Connect your email service (Gmail, Outlook, etc.)</li>
+                                <li>Create an email template in the EmailJS dashboard</li>
+                                <li>Get your Service ID, Template ID, and Public Key</li>
+                                <li>Add EmailJS SDK before closing <code>&lt;/body&gt;</code> tag in <code>contact.html</code>:</li>
+                            </ol>
+
+                            <div class="code-block">
+                                <pre><code>&lt;script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+    emailjs.init('YOUR_PUBLIC_KEY');
+&lt;/script&gt;</code></pre>
+                            </div>
+
+                            <ol start="6">
+                                <li>Update the form handler in <code>assets/js/main.js</code>:</li>
+                            </ol>
+
+                            <div class="code-block">
+                                <pre><code>appointmentForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    emailjs.sendForm('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', this)
+        .then(function() {
+            alert('Thank you! We will contact you within 24 hours.');
+            appointmentForm.reset();
+        }, function(error) {
+            alert('Failed to send. Please try again or call us.');
+            console.log('Error:', error);
+        });
+});</code></pre>
+                            </div>
+
+                            <div class="success-box">
+                                <strong>Pros:</strong> No backend required, works with any hosting, easy setup
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Method 5: Google Forms (Quick Alternative)</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Best for:</strong> Quick solution without styling control</p>
+                            <p><strong>Cost:</strong> Free</p>
+                            
+                            <h4>Setup Steps:</h4>
+                            <ol>
+                                <li>Create a Google Form with matching fields</li>
+                                <li>Get the form's pre-filled link</li>
+                                <li>Extract entry IDs for each field</li>
+                                <li>Update your form action:</li>
+                            </ol>
+
+                            <div class="code-block">
+                                <pre><code>&lt;form action="https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse" method="POST" target="hidden_iframe"&gt;
+    &lt;input type="text" name="entry.123456789" id="firstName" required&gt;
+    &lt;!-- Match other fields with their entry IDs --&gt;
+&lt;/form&gt;
+
+&lt;iframe name="hidden_iframe" style="display:none;"&gt;&lt;/iframe&gt;</code></pre>
+                            </div>
+
+                            <div class="info-box">
+                                <strong>Note:</strong> This method requires mapping your form fields to Google Form entry IDs. Less elegant but functional.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Form Field Customization</h3>
+                <p>To add, remove, or modify form fields, edit the HTML in <code>contact.html</code>:</p>
+
+                <div class="code-block">
+                    <pre><code>&lt;div class="form-group"&gt;
+    &lt;label for="fieldName"&gt;Field Label *&lt;/label&gt;
+    &lt;input type="text" id="fieldName" name="fieldName" required&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+            </section>
+
+            <!-- Responsive Design -->
+            <section id="responsive" class="docs-section">
+                <h2>Responsive Design</h2>
+                <p>The template is fully responsive and optimized for all devices.</p>
+
+                <h3>Breakpoints</h3>
+                <p>The template uses the following breakpoints in <code>assets/css/responsive.css</code>:</p>
+
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Device</th>
+                                <th>Breakpoint</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Desktop</td>
+                                <td>1025px and up</td>
+                                <td>Default styles apply</td>
+                            </tr>
+                            <tr>
+                                <td>Tablet</td>
+                                <td>768px - 1024px</td>
+                                <td>Adjusted grid layouts, 2-column designs</td>
+                            </tr>
+                            <tr>
+                                <td>Mobile</td>
+                                <td>481px - 768px</td>
+                                <td>Single column, stacked navigation</td>
+                            </tr>
+                            <tr>
+                                <td>Small Mobile</td>
+                                <td>Up to 480px</td>
+                                <td>Optimized for smallest screens</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Mobile Menu</h3>
+                <p>The navigation automatically converts to a hamburger menu on mobile devices. The toggle functionality is handled in <code>main.js</code>.</p>
+
+                <h3>Testing Responsiveness</h3>
+                <ul>
+                    <li>Use browser developer tools (F12) and toggle device toolbar</li>
+                    <li>Test on actual devices when possible</li>
+                    <li>Check popular tools: <a href="https://responsivedesignchecker.com/" target="_blank">Responsive Design Checker</a></li>
+                    <li>Verify touch targets are at least 44x44px for mobile usability</li>
+                </ul>
+            </section>
+
+            <!-- Animations -->
+            <section id="animations" class="docs-section">
+                <h2>Animations</h2>
+                
+                <h3>Scroll Animations</h3>
+                <p>The template includes smooth fade-in animations triggered when elements enter the viewport.</p>
+
+                <h4>How It Works:</h4>
+                <ol>
+                    <li>Elements with class <code>fade-in</code> start hidden and shifted down</li>
+                    <li>JavaScript uses Intersection Observer API to detect when elements enter viewport</li>
+                    <li>Class <code>visible</code> is added, triggering CSS transition</li>
+                </ol>
+
+                <h4>Adding Animation to New Elements:</h4>
+                <div class="code-block">
+                    <pre><code>&lt;div class="fade-in"&gt;
+    &lt;!-- Your content will fade in on scroll --&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+
+                <h3>Floating Button Animation</h3>
+                <p>The appointment button has a continuous pulse animation defined in CSS:</p>
+
+                <div class="code-block">
+                    <pre><code>@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 8px 32px rgba(15, 164, 175, 0.3);
+    }
+    50% {
+        box-shadow: 0 8px 32px rgba(15, 164, 175, 0.6);
+    }
+}</code></pre>
+                </div>
+
+                <h3>Disabling Animations</h3>
+                <p>To disable animations (for accessibility or preference):</p>
+
+                <div class="code-block">
+                    <pre><code>/* Add to style.css */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Browser Support -->
+            <section id="browser-support" class="docs-section">
+                <h2>Browser Support</h2>
+                <p>The template is compatible with all modern browsers:</p>
+
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Browser</th>
+                                <th>Supported Versions</th>
+                                <th>Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Chrome</td>
+                                <td>Last 2 versions</td>
+                                <td>Full support</td>
+                            </tr>
+                            <tr>
+                                <td>Firefox</td>
+                                <td>Last 2 versions</td>
+                                <td>Full support</td>
+                            </tr>
+                            <tr>
+                                <td>Safari</td>
+                                <td>Last 2 versions</td>
+                                <td>Full support</td>
+                            </tr>
+                            <tr>
+                                <td>Edge</td>
+                                <td>Last 2 versions</td>
+                                <td>Full support</td>
+                            </tr>
+                            <tr>
+                                <td>Opera</td>
+                                <td>Last 2 versions</td>
+                                <td>Full support</td>
+                            </tr>
+                            <tr>
+                                <td>IE 11</td>
+                                <td>Not supported</td>
+                                <td>Use polyfills if needed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Features Used</h3>
+                <ul>
+                    <li>CSS Grid and Flexbox</li>
+                    <li>CSS Custom Properties (variables)</li>
+                    <li>Intersection Observer API</li>
+                    <li>ES6+ JavaScript</li>
+                </ul>
+
+                <div class="info-box">
+                    <strong>Note:</strong> Internet Explorer 11 is not supported. If IE11 support is required, you'll need to add polyfills and transpile JavaScript.
+                </div>
+            </section>
+
+            <!-- Troubleshooting -->
+            <section id="troubleshooting" class="docs-section">
+                <h2>Troubleshooting</h2>
+
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Images are not displaying</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Possible causes:</strong></p>
+                            <ul>
+                                <li>Incorrect file path (check relative paths from HTML file location)</li>
+                                <li>File name case sensitivity (use exact case: image.jpg vs Image.jpg)</li>
+                                <li>Missing images folder or files</li>
+                            </ul>
+                            <p><strong>Solution:</strong> Verify file paths and ensure images exist in specified location.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>CSS styles not applying</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Possible causes:</strong></p>
+                            <ul>
+                                <li>CSS file path is incorrect</li>
+                                <li>Browser cache showing old styles</li>
+                                <li>CSS file was modified incorrectly</li>
+                            </ul>
+                            <p><strong>Solution:</strong></p>
+                            <ol>
+                                <li>Check CSS file paths in <code>&lt;head&gt;</code></li>
+                                <li>Hard refresh: Ctrl+Shift+R (Windows) or Cmd+Shift+R (Mac)</li>
+                                <li>Verify CSS syntax (missing brackets, semicolons)</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Mobile menu not working</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Possible causes:</strong></p>
+                            <ul>
+                                <li>JavaScript file not loaded</li>
+                                <li>ID attributes changed or missing</li>
+                                <li>JavaScript error preventing execution</li>
+                            </ul>
+                            <p><strong>Solution:</strong></p>
+                            <ol>
+                                <li>Check browser console (F12) for JavaScript errors</li>
+                                <li>Verify <code>main.js</code> is linked before closing <code>&lt;/body&gt;</code></li>
+                                <li>Ensure IDs match: <code>navToggle</code> and <code>navMenu</code></li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Form not sending emails</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Remember:</strong> Pure HTML/CSS/JS cannot send emails. You must implement a solution from the Form Setup section.</p>
+                            <p><strong>If using Formspree/Netlify/EmailJS:</strong></p>
+                            <ul>
+                                <li>Verify your API keys or form IDs are correct</li>
+                                <li>Check spam folder for emails</li>
+                                <li>Review service dashboard for error messages</li>
+                            </ul>
+                            <p><strong>If using PHP:</strong></p>
+                            <ul>
+                                <li>Ensure hosting supports PHP mail()</li>
+                                <li>Check server error logs</li>
+                                <li>Verify email is not blocked by spam filters</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Animations not working</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Possible causes:</strong></p>
+                            <ul>
+                                <li>JavaScript not loaded or errors present</li>
+                                <li>Browser doesn't support Intersection Observer</li>
+                                <li>User has prefers-reduced-motion enabled</li>
+                            </ul>
+                            <p><strong>Solution:</strong></p>
+                            <ol>
+                                <li>Check browser console for errors</li>
+                                <li>Test in a modern browser (Chrome, Firefox, Safari)</li>
+                                <li>Verify <code>fade-in</code> class is on elements</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Layout broken on mobile</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Possible causes:</strong></p>
+                            <ul>
+                                <li>responsive.css not linked</li>
+                                <li>Viewport meta tag missing</li>
+                                <li>Custom CSS overriding responsive styles</li>
+                            </ul>
+                            <p><strong>Solution:</strong></p>
+                            <ol>
+                                <li>Verify <code>&lt;meta name="viewport"&gt;</code> is in <code>&lt;head&gt;</code></li>
+                                <li>Check responsive.css is linked after style.css</li>
+                                <li>Test with browser developer tools device mode</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Getting Additional Help</h3>
+                <p>If you continue to experience issues:</p>
+                <ul>
+                    <li>Check browser console for error messages (F12 → Console tab)</li>
+                    <li>Validate HTML: <a href="https://validator.w3.org/" target="_blank">W3C Markup Validator</a></li>
+                    <li>Validate CSS: <a href="https://jigsaw.w3.org/css-validator/" target="_blank">W3C CSS Validator</a></li>
+                    <li>Test in different browsers to isolate browser-specific issues</li>
+                </ul>
+            </section>
+
+            <!-- Credits -->
+            <section id="credits" class="docs-section">
+                <h2>Credits</h2>
+                
+                <h3>Fonts</h3>
+                <ul>
+                    <li><strong>Inter</strong> - Body text font by Rasmus Andersson</li>
+                    <li><strong>Poppins</strong> - Heading font by Indian Type Foundry</li>
+                    <li>Both fonts loaded from <a href="https://fonts.google.com/" target="_blank">Google Fonts</a></li>
+                </ul>
+
+                <h3>Icons</h3>
+                <ul>
+                    <li>All icons are custom SVG graphics</li>
+                    <li>Icon design inspired by <a href="https://feathericons.com/" target="_blank">Feather Icons</a></li>
+                </ul>
+
+                <h3>Images</h3>
+                <ul>
+                    <li>Placeholder images from <a href="https://unsplash.com/" target="_blank">Unsplash</a></li>
+                    <li>Replace with your own professional medical photography</li>
+                </ul>
+
+                <h3>Technologies</h3>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3 (Grid, Flexbox, Custom Properties)</li>
+                    <li>Vanilla JavaScript (ES6+)</li>
+                    <li>Intersection Observer API</li>
+                </ul>
+
+                <h3>License</h3>
+                <p>This template is provided for use in your healthcare projects. You may:</p>
+                <ul>
+                    <li>Use for personal or commercial projects</li>
+                    <li>Modify and customize as needed</li>
+                    <li>Create multiple sites with this template</li>
+                </ul>
+                <p>Please do not:</p>
+                <ul>
+                    <li>Redistribute or resell the template</li>
+                    <li>Claim it as your own creation</li>
+                </ul>
+
+                <div class="success-box">
+                    <h3>Thank You!</h3>
+                    <p>Thank you for choosing the MediCare Clinic Template. We hope it serves your healthcare website needs perfectly. If you found this template helpful, please consider sharing it with others who might benefit from it.</p>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="docs-footer">
+                <p>&copy; 2025 MediCare Clinic Template. All rights reserved.</p>
+                <p>Documentation Version 1.0.0 | Last Updated: November 28, 2025</p>
+            </footer>
+        </div>
+    </main>
+
+    <script src="assets/js/docs.js"></script>
+</body>
+</html>
